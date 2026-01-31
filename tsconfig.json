@@ -8,10 +8,15 @@
       ]
     }
   },
+  "exclude": [
+    "node_modules",
+    "app-example",
+    "ws-server",
+    "android",
+    "ios"
+  ],
   "include": [
     "**/*.ts",
-    "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "**/*.tsx"
   ]
 }

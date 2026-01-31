@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# Freelancer Portfolio Showcase
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo React Native app for a freelancer marketplace demo. Data is split between:
+- Remote read-only API (freelancers, projects, services, testimonials)
+- Local SQLite (auth, requests, contracts, invoices, messages)
+- WebSocket server (real-time chat broadcast; messages persist locally in SQLite)
 
-## Get started
+## Requirements
 
-1. Install dependencies
+- Node.js + npm
+- Expo CLI (via `npx expo`)
 
-   ```bash
-   npm install
-   ```
+## Setup
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+1) Install dependencies
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2) Start the local API (JSON Server)
 
-## Learn more
+```bash
+npx json-server --watch api/db.json --port 4000
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+3) Start the WebSocket server (real-time chat)
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+In a new terminal:
 
-## Join the community
+```bash
+cd ws-server
+npm install
+npm start
+```
 
-Join our community of developers creating universal apps.
+Default WebSocket port: `4001`.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+4) Start the app
+
+```bash
+npx expo start
+```
+
+## API base URL
+
+Update `src/constants/api.ts` if you run on a physical device.
+
+- Android emulator: `http://10.0.2.2:4000`
+- iOS simulator + web: `http://localhost:4000`
+- Physical device: use your computer LAN IP (example: `http://192.168.1.25:4000`)
+
+## WebSocket base URL
+
+Update `src/constants/ws.ts` if you run on a physical device.
+
+- Android emulator: `ws://10.0.2.2:4001`
+- iOS simulator + web: `ws://localhost:4001`
+- Physical device: use your computer LAN IP (example: `ws://192.168.1.25:4001`)
+
+## Project structure
+
+Pages live in `src/pages/<PageName>` and typically include:
+- `index.tsx` (UI)
+- `logic.tsx` (data + handlers)
+- `styles.ts` (styles)
+
+Navigation lives in `src/navigation`. Database helpers are in `src/database`.
+
+## Notes
+
+- TanStack Query is used for API fetching and caching.
+- SQLite is used for authenticated flows and transactional data.
+

@@ -1,0 +1,510 @@
+{
+  "freelancers": [
+    {
+      "id": "seed_freelancer_1",
+      "display_name": "Alex Carter",
+      "headline": "React Native Developer",
+      "bio": "I build fast, polished mobile apps with Expo + React Native.",
+      "skills_json": "[\"React Native\",\"Expo\",\"TypeScript\",\"SQLite\"]",
+      "github_username": "expo",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_2",
+      "display_name": "Mila Petrova",
+      "headline": "Full-Stack Freelancer",
+      "bio": "From UI to backend integrations, clean architecture and great UX.",
+      "skills_json": "[\"React\",\"Node.js\",\"UX\",\"APIs\"]",
+      "github_username": "facebook",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_3",
+      "display_name": "Samir Ali",
+      "headline": "Mobile + Web",
+      "bio": "Web and mobile builds with a focus on performance and accessibility.",
+      "skills_json": "[\"React Native\",\"React\",\"Accessibility\",\"Animations\"]",
+      "github_username": "vercel",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_4",
+      "display_name": "Jordan Kim",
+      "headline": "UI/UX Designer & Frontend Developer",
+      "bio": "Creating beautiful, intuitive interfaces that users love. Specialized in design systems and component libraries.",
+      "skills_json": "[\"Figma\",\"React\",\"CSS\",\"Design Systems\",\"Prototyping\"]",
+      "github_username": "vercel",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_5",
+      "display_name": "Elena Rodriguez",
+      "headline": "Backend & DevOps Engineer",
+      "bio": "Building scalable APIs and cloud infrastructure. Expert in microservices, Docker, and AWS.",
+      "skills_json": "[\"Node.js\",\"Python\",\"Docker\",\"AWS\",\"PostgreSQL\",\"Kubernetes\"]",
+      "github_username": "github",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_6",
+      "display_name": "David Park",
+      "headline": "Full-Stack JavaScript Developer",
+      "bio": "Versatile developer specializing in modern JavaScript frameworks and real-time applications.",
+      "skills_json": "[\"JavaScript\",\"Vue.js\",\"Express.js\",\"MongoDB\",\"WebSockets\"]",
+      "github_username": "vuejs",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "seed_freelancer_7",
+      "display_name": "Sophie Chen",
+      "headline": "Mobile App Developer",
+      "bio": "Native iOS and Android development with a passion for smooth animations and native performance.",
+      "skills_json": "[\"Swift\",\"Kotlin\",\"iOS\",\"Android\",\"Firebase\"]",
+      "github_username": "apple",
+      "avatar_url": null,
+      "created_at": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project_1_1",
+      "freelancer_id": "seed_freelancer_1",
+      "title": "E-commerce Mobile App",
+      "description": "Built a full-featured e-commerce app with React Native, including shopping cart, payment integration, and order tracking.",
+      "image_url": "https://picsum.photos/seed/project_1_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_1_1-1/900/600",
+        "https://picsum.photos/seed/project_1_1-2/900/600"
+      ],
+      "technologies_json": "[\"React Native\",\"Expo\",\"TypeScript\",\"Stripe API\"]",
+      "project_url": "https://github.com/example/ecommerce-app",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_1_2",
+      "freelancer_id": "seed_freelancer_1",
+      "title": "Fitness Tracking App",
+      "description": "Cross-platform fitness tracking application with real-time workout monitoring and progress charts.",
+      "image_url": "https://picsum.photos/seed/project_1_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_1_2-1/900/600",
+        "https://picsum.photos/seed/project_1_2-2/900/600"
+      ],
+      "technologies_json": "[\"React Native\",\"Expo\",\"SQLite\",\"Charts\"]",
+      "project_url": "https://github.com/example/fitness-app",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_2_1",
+      "freelancer_id": "seed_freelancer_2",
+      "title": "SaaS Dashboard Platform",
+      "description": "Complete SaaS platform with admin dashboard, user management, and analytics integration.",
+      "image_url": "https://picsum.photos/seed/project_2_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_2_1-1/900/600",
+        "https://picsum.photos/seed/project_2_1-2/900/600"
+      ],
+      "technologies_json": "[\"React\",\"Node.js\",\"PostgreSQL\",\"D3.js\"]",
+      "project_url": "https://github.com/example/saas-platform",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_2_2",
+      "freelancer_id": "seed_freelancer_2",
+      "title": "Real-time Chat Application",
+      "description": "Scalable real-time messaging app with WebSocket support, file sharing, and encryption.",
+      "image_url": "https://picsum.photos/seed/project_2_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_2_2-1/900/600",
+        "https://picsum.photos/seed/project_2_2-2/900/600"
+      ],
+      "technologies_json": "[\"React\",\"Node.js\",\"Socket.io\",\"MongoDB\"]",
+      "project_url": "https://github.com/example/chat-app",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_3_1",
+      "freelancer_id": "seed_freelancer_3",
+      "title": "Accessible News Reader",
+      "description": "News aggregation app with full accessibility support, screen reader optimization, and WCAG compliance.",
+      "image_url": "https://picsum.photos/seed/project_3_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_3_1-1/900/600",
+        "https://picsum.photos/seed/project_3_1-2/900/600"
+      ],
+      "technologies_json": "[\"React Native\",\"Accessibility\",\"RSS\",\"VoiceOver\"]",
+      "project_url": "https://github.com/example/news-reader",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_4_1",
+      "freelancer_id": "seed_freelancer_4",
+      "title": "Design System Component Library",
+      "description": "Comprehensive design system with React components, Storybook documentation, and Figma design tokens.",
+      "image_url": "https://picsum.photos/seed/project_4_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_4_1-1/900/600",
+        "https://picsum.photos/seed/project_4_1-2/900/600"
+      ],
+      "technologies_json": "[\"React\",\"TypeScript\",\"Storybook\",\"Figma\",\"CSS-in-JS\"]",
+      "project_url": "https://github.com/example/design-system",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_4_2",
+      "freelancer_id": "seed_freelancer_4",
+      "title": "E-commerce Product Showcase",
+      "description": "Beautiful product catalog with advanced filtering, animations, and responsive design.",
+      "image_url": "https://picsum.photos/seed/project_4_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_4_2-1/900/600",
+        "https://picsum.photos/seed/project_4_2-2/900/600"
+      ],
+      "technologies_json": "[\"React\",\"Framer Motion\",\"Tailwind CSS\",\"Figma\"]",
+      "project_url": "https://github.com/example/product-showcase",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_5_1",
+      "freelancer_id": "seed_freelancer_5",
+      "title": "Microservices API Gateway",
+      "description": "Scalable API gateway built with Node.js, handling authentication, rate limiting, and request routing.",
+      "image_url": "https://picsum.photos/seed/project_5_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_5_1-1/900/600",
+        "https://picsum.photos/seed/project_5_1-2/900/600"
+      ],
+      "technologies_json": "[\"Node.js\",\"Express\",\"Docker\",\"Redis\",\"Kubernetes\"]",
+      "project_url": "https://github.com/example/api-gateway",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_5_2",
+      "freelancer_id": "seed_freelancer_5",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Terraform and CI/CD pipeline for automated AWS infrastructure deployment.",
+      "image_url": "https://picsum.photos/seed/project_5_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_5_2-1/900/600",
+        "https://picsum.photos/seed/project_5_2-2/900/600"
+      ],
+      "technologies_json": "[\"Terraform\",\"AWS\",\"GitHub Actions\",\"Docker\",\"ECS\"]",
+      "project_url": "https://github.com/example/infrastructure",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_5_3",
+      "freelancer_id": "seed_freelancer_5",
+      "title": "Real-time Analytics Backend",
+      "description": "High-performance analytics API with PostgreSQL, Redis caching, and WebSocket support.",
+      "image_url": "https://picsum.photos/seed/project_5_3-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_5_3-1/900/600",
+        "https://picsum.photos/seed/project_5_3-2/900/600"
+      ],
+      "technologies_json": "[\"Python\",\"FastAPI\",\"PostgreSQL\",\"Redis\",\"WebSockets\"]",
+      "project_url": "https://github.com/example/analytics-api",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_6_1",
+      "freelancer_id": "seed_freelancer_6",
+      "title": "Vue.js Admin Dashboard",
+      "description": "Feature-rich admin dashboard with data visualization, user management, and real-time updates.",
+      "image_url": "https://picsum.photos/seed/project_6_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_6_1-1/900/600",
+        "https://picsum.photos/seed/project_6_1-2/900/600"
+      ],
+      "technologies_json": "[\"Vue.js\",\"Vuex\",\"Chart.js\",\"Express.js\",\"MongoDB\"]",
+      "project_url": "https://github.com/example/vue-dashboard",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_6_2",
+      "freelancer_id": "seed_freelancer_6",
+      "title": "Collaborative Whiteboard App",
+      "description": "Real-time collaborative whiteboard with WebSocket synchronization and drawing tools.",
+      "image_url": "https://picsum.photos/seed/project_6_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_6_2-1/900/600",
+        "https://picsum.photos/seed/project_6_2-2/900/600"
+      ],
+      "technologies_json": "[\"Vue.js\",\"Canvas API\",\"Socket.io\",\"Node.js\",\"MongoDB\"]",
+      "project_url": "https://github.com/example/whiteboard",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_7_1",
+      "freelancer_id": "seed_freelancer_7",
+      "title": "iOS Fitness Tracker",
+      "description": "Native iOS app with HealthKit integration, workout tracking, and beautiful SwiftUI interface.",
+      "image_url": "https://picsum.photos/seed/project_7_1-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_7_1-1/900/600",
+        "https://picsum.photos/seed/project_7_1-2/900/600"
+      ],
+      "technologies_json": "[\"Swift\",\"SwiftUI\",\"HealthKit\",\"Core Data\",\"Combine\"]",
+      "project_url": "https://github.com/example/ios-fitness",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_7_2",
+      "freelancer_id": "seed_freelancer_7",
+      "title": "Android Social Media App",
+      "description": "Full-featured social media app with real-time messaging, image sharing, and push notifications.",
+      "image_url": "https://picsum.photos/seed/project_7_2-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_7_2-1/900/600",
+        "https://picsum.photos/seed/project_7_2-2/900/600"
+      ],
+      "technologies_json": "[\"Kotlin\",\"Jetpack Compose\",\"Firebase\",\"Room\",\"Coroutines\"]",
+      "project_url": "https://github.com/example/android-social",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "project_7_3",
+      "freelancer_id": "seed_freelancer_7",
+      "title": "Cross-Platform Task Manager",
+      "description": "Task management app with sync across iOS and Android using shared backend.",
+      "image_url": "https://picsum.photos/seed/project_7_3-1/900/600",
+      "image_urls": [
+        "https://picsum.photos/seed/project_7_3-1/900/600",
+        "https://picsum.photos/seed/project_7_3-2/900/600"
+      ],
+      "technologies_json": "[\"Swift\",\"Kotlin\",\"Firebase\",\"Cloud Functions\"]",
+      "project_url": "https://github.com/example/task-manager",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "service_1_1",
+      "freelancer_id": "seed_freelancer_1",
+      "name": "Mobile App Development",
+      "description": "Full-stack mobile application development using React Native and Expo.",
+      "price_range": "$50-100/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_1_2",
+      "freelancer_id": "seed_freelancer_1",
+      "name": "App Maintenance & Support",
+      "description": "Ongoing maintenance, bug fixes, and feature updates for existing apps.",
+      "price_range": "$40-80/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_2_1",
+      "freelancer_id": "seed_freelancer_2",
+      "name": "Full-Stack Web Development",
+      "description": "Complete web application development from frontend to backend.",
+      "price_range": "$60-120/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_2_2",
+      "freelancer_id": "seed_freelancer_2",
+      "name": "API Integration & Architecture",
+      "description": "Design and implement RESTful APIs, microservices, and system architecture.",
+      "price_range": "$70-130/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_3_1",
+      "freelancer_id": "seed_freelancer_3",
+      "name": "Accessible UI/UX Design",
+      "description": "User interface design with accessibility best practices and WCAG compliance.",
+      "price_range": "$50-90/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_3_2",
+      "freelancer_id": "seed_freelancer_3",
+      "name": "Mobile App Development",
+      "description": "Cross-platform mobile app development with performance optimization.",
+      "price_range": "$55-95/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_4_1",
+      "freelancer_id": "seed_freelancer_4",
+      "name": "UI/UX Design",
+      "description": "User interface and experience design with modern design systems and prototyping.",
+      "price_range": "$60-110/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_4_2",
+      "freelancer_id": "seed_freelancer_4",
+      "name": "Frontend Development",
+      "description": "Building responsive, accessible web interfaces with React and modern CSS.",
+      "price_range": "$55-100/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_5_1",
+      "freelancer_id": "seed_freelancer_5",
+      "name": "Backend API Development",
+      "description": "RESTful and GraphQL API development with scalable architecture.",
+      "price_range": "$70-140/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_5_2",
+      "freelancer_id": "seed_freelancer_5",
+      "name": "DevOps & Cloud Infrastructure",
+      "description": "CI/CD pipelines, containerization, and cloud infrastructure setup.",
+      "price_range": "$80-150/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_6_1",
+      "freelancer_id": "seed_freelancer_6",
+      "name": "Vue.js Development",
+      "description": "Full-stack Vue.js applications with modern tooling and best practices.",
+      "price_range": "$55-105/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_6_2",
+      "freelancer_id": "seed_freelancer_6",
+      "name": "Real-time Application Development",
+      "description": "Building real-time features with WebSockets and modern JavaScript.",
+      "price_range": "$60-115/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_7_1",
+      "freelancer_id": "seed_freelancer_7",
+      "name": "iOS App Development",
+      "description": "Native iOS app development with Swift and SwiftUI.",
+      "price_range": "$65-120/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "service_7_2",
+      "freelancer_id": "seed_freelancer_7",
+      "name": "Android App Development",
+      "description": "Native Android app development with Kotlin and Jetpack Compose.",
+      "price_range": "$65-120/hour",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "testimonial_1_1",
+      "freelancer_id": "seed_freelancer_1",
+      "client_name": "Sarah Johnson",
+      "client_title": "CEO, TechStart Inc.",
+      "rating": 5,
+      "comment": "Alex delivered an outstanding mobile app that exceeded our expectations. Professional, timely, and highly skilled.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_1_2",
+      "freelancer_id": "seed_freelancer_1",
+      "client_name": "Michael Chen",
+      "client_title": "Product Manager",
+      "rating": 5,
+      "comment": "Working with Alex was a pleasure. The app is fast, well-designed, and the code quality is excellent.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_2_1",
+      "freelancer_id": "seed_freelancer_2",
+      "client_name": "Emma Wilson",
+      "client_title": "Founder, StartupHub",
+      "rating": 5,
+      "comment": "Mila built our entire platform from scratch. Her attention to detail and expertise in full-stack development is impressive.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_2_2",
+      "freelancer_id": "seed_freelancer_2",
+      "client_name": "David Brown",
+      "client_title": "CTO",
+      "rating": 4,
+      "comment": "Great developer with strong problem-solving skills. The real-time chat feature works flawlessly.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_3_1",
+      "freelancer_id": "seed_freelancer_3",
+      "client_name": "Lisa Anderson",
+      "client_title": "Accessibility Director",
+      "rating": 5,
+      "comment": "Samir's focus on accessibility is outstanding. Our app is now fully accessible and has been praised by users with disabilities.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_4_1",
+      "freelancer_id": "seed_freelancer_4",
+      "client_name": "Robert Taylor",
+      "client_title": "Product Designer",
+      "rating": 5,
+      "comment": "Jordan created an amazing design system that our entire team now uses. The attention to detail and consistency is impressive.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_4_2",
+      "freelancer_id": "seed_freelancer_4",
+      "client_name": "Amanda White",
+      "client_title": "Startup Founder",
+      "rating": 5,
+      "comment": "Working with Jordan was a game-changer. The UI design exceeded our expectations and users love the interface.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_5_1",
+      "freelancer_id": "seed_freelancer_5",
+      "client_name": "James Martinez",
+      "client_title": "CTO",
+      "rating": 5,
+      "comment": "Elena set up our entire cloud infrastructure and it's been rock solid. Her DevOps expertise saved us months of work.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_5_2",
+      "freelancer_id": "seed_freelancer_5",
+      "client_name": "Patricia Lee",
+      "client_title": "Engineering Manager",
+      "rating": 4,
+      "comment": "The API gateway Elena built handles millions of requests daily without issues. Highly recommend her backend work.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_6_1",
+      "freelancer_id": "seed_freelancer_6",
+      "client_name": "Thomas Wright",
+      "client_title": "Product Manager",
+      "rating": 5,
+      "comment": "David built our Vue.js dashboard quickly and it's been running smoothly. Great communication and code quality.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_7_1",
+      "freelancer_id": "seed_freelancer_7",
+      "client_name": "Jennifer Davis",
+      "client_title": "Mobile Product Lead",
+      "rating": 5,
+      "comment": "Sophie delivered both iOS and Android apps on time. The native performance is excellent and the code is clean.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "testimonial_7_2",
+      "freelancer_id": "seed_freelancer_7",
+      "client_name": "Christopher Moore",
+      "client_title": "Founder",
+      "rating": 5,
+      "comment": "The fitness tracker app Sophie built is beautiful and functional. Users love the HealthKit integration.",
+      "created_at": "2026-01-01T00:00:00.000Z"
+    }
+  ]
+}
